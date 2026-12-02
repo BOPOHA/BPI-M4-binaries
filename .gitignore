@@ -4,6 +4,8 @@
 *.bin
 !vendor/bpi-m4/hw_setting_2DDR4_2GB_2400.bin
 !vendor/bpi-m4/u-boot-bpi-m4.bin
+!vendor/bpi-m4/bootmon-new.bin
+!vendor/bpi-m4/mips-bootmon-new.bin
 *.img
 *.raw
 *.key

@@ -18,6 +18,66 @@
       "source": "https://raw.githubusercontent.com/BPI-SINOVOIP/BPI-M4-bsp/25f5b88ec4ba34029f964693dc34028b26e6c67c/rtk-pack/rtk/bpi-m4/configs/default/linux/u-boot-bpi-m4.bin",
       "source_repository": "https://github.com/BPI-SINOVOIP/BPI-M4-bsp/tree/25f5b88ec4ba34029f964693dc34028b26e6c67c/u-boot-rtk",
       "license_status": "Contains U-Boot code. Its component license terms and the complete corresponding-source match have not been confirmed for this prebuilt file."
+    },
+    {
+      "path": "vendor/bpi-m4/bootmon-new.bin",
+      "bytes": 91896,
+      "sha256": "edda59e18466e8d23f879c42973c7f16b63cd80940acea655314e991e94757c5",
+      "source": "https://raw.githubusercontent.com/BPI-SINOVOIP/BPI-M4-bsp/25f5b88ec4ba34029f964693dc34028b26e6c67c/u-boot-rtk/examples/flash_writer_vm/bootimage/rtd1395/0001/bootmon-new.bin",
+      "board": "BPI-M4, RTD1395",
+      "use": "ARM boot code",
+      "license": "NOASSERTION",
+      "license_status": "Public vendor file. No file-specific redistribution terms confirmed. Preserve upstream bytes and notices."
+    },
+    {
+      "path": "vendor/bpi-m4/mips-bootmon-new.bin",
+      "bytes": 872,
+      "sha256": "cfac7a6cf9a33de310270dc05bb07d5b6ec6286c50d764c91681e7bff613e312",
+      "source": "https://raw.githubusercontent.com/BPI-SINOVOIP/BPI-M4-bsp/25f5b88ec4ba34029f964693dc34028b26e6c67c/u-boot-rtk/examples/flash_writer_vm/bootimage/rtd1395/0001/mips-bootmon-new.bin",
+      "board": "BPI-M4, RTD1395",
+      "use": "MIPS boot code",
+      "license": "NOASSERTION",
+      "license_status": "Public vendor file. No file-specific redistribution terms confirmed. Preserve upstream bytes and notices."
+    },
+    {
+      "path": "vendor/bpi-m4/fsbl-loader-spi-00.00-bootcode-addr-0x00100000.bin.enc",
+      "bytes": 31240,
+      "sha256": "cd201712e767b8de74fe421b9fedde1fe3f31255115a174012fc7e3050716228",
+      "source": "https://raw.githubusercontent.com/BPI-SINOVOIP/BPI-M4-bsp/25f5b88ec4ba34029f964693dc34028b26e6c67c/u-boot-rtk/examples/flash_writer_vm/bootimage/rtd1395/0001/fsbl-loader-spi-00.00-bootcode-addr-0x00100000.bin.enc",
+      "board": "BPI-M4, RTD1395",
+      "use": "SPI FSBL for U-Boot at 0x00100000",
+      "license": "NOASSERTION",
+      "license_status": "Public vendor file. No file-specific redistribution terms confirmed. Preserve upstream bytes and notices."
+    },
+    {
+      "path": "vendor/bpi-m4/bind.bin.hex",
+      "bytes": 4094304,
+      "sha256": "6929f6ebaf768455aacbf34142fb379412d1a7bf955a54b7d0e98e57c1d6093c",
+      "source": "https://raw.githubusercontent.com/BPI-SINOVOIP/BPI-M4-bsp/25f5b88ec4ba34029f964693dc34028b26e6c67c/u-boot-rtk/examples/flash_writer_vm/Bind/bind.bin.hex",
+      "board": "BPI-M4, RTD1395",
+      "use": "Public packed image; source of the signed 2 GiB SPI DDR record",
+      "license": "NOASSERTION",
+      "license_status": "Public vendor file. No file-specific redistribution terms confirmed. Preserve upstream bytes and notices."
+    },
+    {
+      "path": "vendor/bpi-m4/RTD1395_hwsetting_BOOT_1DDR4_8Gb_s2133.config",
+      "bytes": 14005,
+      "sha256": "522eb661e3723fb9bd8826f35a58aed1077ef69c5eedcc6997c36b4ad75b8668",
+      "source": "https://raw.githubusercontent.com/BPI-SINOVOIP/BPI-M4-bsp/25f5b88ec4ba34029f964693dc34028b26e6c67c/u-boot-rtk/examples/flash_writer_vm/image/hw_setting/rtd1395/bananapi/0001/RTD1395_hwsetting_BOOT_1DDR4_8Gb_s2133.config",
+      "board": "BPI-M4, RTD1395",
+      "use": "1 GiB DDR4 configuration; reference only",
+      "license": "NOASSERTION",
+      "license_status": "Public vendor file. No file-specific redistribution terms confirmed. Preserve upstream bytes and notices."
+    },
+    {
+      "path": "vendor/bpi-m4/RTD1395_hwsetting_BOOT_2DDR4_8Gb_s2133.config",
+      "bytes": 14005,
+      "sha256": "b553cc900bdeeaa03fb71a0c6f87a7c97e4883154e2ae37b167d574fd96383f9",
+      "source": "https://raw.githubusercontent.com/BPI-SINOVOIP/BPI-M4-bsp/25f5b88ec4ba34029f964693dc34028b26e6c67c/u-boot-rtk/examples/flash_writer_vm/image/hw_setting/rtd1395/bananapi/0001/RTD1395_hwsetting_BOOT_2DDR4_8Gb_s2133.config",
+      "board": "BPI-M4, RTD1395",
+      "use": "2 GiB DDR4 configuration; reference only",
+      "license": "NOASSERTION",
+      "license_status": "Public vendor file. No file-specific redistribution terms confirmed. Preserve upstream bytes and notices."
     }
   ]
 }

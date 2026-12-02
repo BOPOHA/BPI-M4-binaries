@@ -12,6 +12,6 @@ verify:
 		printf '%s  %s\n' "$$hash" "$$path" | sha256sum --check --strict --status || \
 			{ echo "Hash mismatch: $$path"; exit 1; }; \
 	done
-	@test "$$(jq -r '.files[].path' PROVENANCE.json | sort)" = "$$(git ls-files vendor | sort)" || \
+	@test "$$(jq -r '.files[].path' PROVENANCE.json | sort)" = "$$(find vendor -type f | sort)" || \
 		{ echo 'Vendor files differ from PROVENANCE.json'; exit 1; }
 	@echo 'Vendor files, hashes, sizes, and provenance agree.'
