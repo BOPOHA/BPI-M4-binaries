@@ -1,0 +1,21 @@
+BOPOHA Non-Commercial Documentation License 1.0
+
+Copyright (c) 2026 BOPOHA contributors.
+
+Permission is granted, free of charge, to use, copy, modify, and redistribute
+the original BOPOHA documentation and metadata in this repository for
+non-commercial purposes only. Keep this notice with each copy. State any
+changes. Commercial use requires prior written permission from the
+BOPOHA copyright holders.
+
+This license does not cover vendor binary files. Those files keep their
+copyright and applicable upstream terms. No additional permission to use,
+modify, redistribute, or sell vendor files is granted by this repository.
+Their license status is recorded in PROVENANCE.json. A public download
+alone does not establish redistribution rights.
+
+THE DOCUMENTATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY ARISING FROM ITS USE.

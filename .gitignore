@@ -1,0 +1,9 @@
+/.idea/
+/private/
+/backups/
+*.bin
+!vendor/bpi-m4/hw_setting_2DDR4_2GB_2400.bin
+!vendor/bpi-m4/u-boot-bpi-m4.bin
+*.img
+*.raw
+*.key

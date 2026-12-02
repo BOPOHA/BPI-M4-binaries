@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "files": [
+    {
+      "path": "vendor/bpi-m4/hw_setting_2DDR4_2GB_2400.bin",
+      "bytes": 3112,
+      "sha256": "dd5ce8f46ca211d387151f17a380008ae7b1854ea6c17ce35b369ed97386f2b1",
+      "license": "NOASSERTION",
+      "source": "https://download.banana-pi.dev/d/3ebbfa04265d4dddb81b/files/?p=%2FTools%2Fimage_download_tools%2Fm4_android_usb_download_tool.zip&dl=1",
+      "board": "BPI-M4, 2 GiB DDR4",
+      "license_status": "No redistribution license notice found in the vendor archive. MIT for the USB reference code does not license this vendor file."
+    },
+    {
+      "path": "vendor/bpi-m4/u-boot-bpi-m4.bin",
+      "bytes": 551808,
+      "sha256": "7bb1a0310090aac90dcac9a6e792120639039fbdebd4a4789a9770c63df60915",
+      "license": "NOASSERTION",
+      "source": "https://raw.githubusercontent.com/BPI-SINOVOIP/BPI-M4-bsp/25f5b88ec4ba34029f964693dc34028b26e6c67c/rtk-pack/rtk/bpi-m4/configs/default/linux/u-boot-bpi-m4.bin",
+      "source_repository": "https://github.com/BPI-SINOVOIP/BPI-M4-bsp/tree/25f5b88ec4ba34029f964693dc34028b26e6c67c/u-boot-rtk",
+      "license_status": "Contains U-Boot code. Its component license terms and the complete corresponding-source match have not been confirmed for this prebuilt file."
+    }
+  ]
+}
